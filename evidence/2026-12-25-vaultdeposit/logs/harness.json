@@ -1,0 +1,352 @@
+{
+  "cases": [
+    {
+      "actual": "format",
+      "case": "tx_format_type68_delegatable",
+      "detail": "ok",
+      "expected": "format",
+      "pass": true
+    },
+    {
+      "actual": "temDISABLED",
+      "case": "feature_single_asset_vault_off",
+      "detail": "ok",
+      "expected": "temDISABLED",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID_FLAG",
+      "case": "flags_universal_only_mask",
+      "detail": "ok",
+      "expected": "temINVALID_FLAG",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "flags_universal_ok",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "object",
+      "case": "lt_vault_fields",
+      "detail": "ok",
+      "expected": "object",
+      "pass": true
+    },
+    {
+      "actual": "temMALFORMED",
+      "case": "preflight_zero_vault_id",
+      "detail": "ok",
+      "expected": "temMALFORMED",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_AMOUNT",
+      "case": "preflight_zero_amount",
+      "detail": "ok",
+      "expected": "temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_AMOUNT",
+      "case": "preflight_negative_amount",
+      "detail": "ok",
+      "expected": "temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "actual": "temMALFORMED",
+      "case": "preflight_zero_id_before_amount",
+      "detail": "ok",
+      "expected": "temMALFORMED",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preflight_ok",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_ENTRY",
+      "case": "preclaim_vault_missing",
+      "detail": "ok",
+      "expected": "tecNO_ENTRY",
+      "pass": true
+    },
+    {
+      "actual": "tecWRONG_ASSET",
+      "case": "preclaim_wrong_asset",
+      "detail": "ok",
+      "expected": "tecWRONG_ASSET",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_AUTH",
+      "case": "preclaim_can_transfer_passthrough",
+      "detail": "ok",
+      "expected": "tecNO_AUTH",
+      "pass": true
+    },
+    {
+      "actual": "tefINTERNAL",
+      "case": "preclaim_share_equals_asset_internal",
+      "detail": "ok",
+      "expected": "tefINTERNAL",
+      "pass": true
+    },
+    {
+      "actual": "tefINTERNAL",
+      "case": "preclaim_issuance_missing_internal",
+      "detail": "ok",
+      "expected": "tefINTERNAL",
+      "pass": true
+    },
+    {
+      "actual": "tefINTERNAL",
+      "case": "preclaim_issuance_locked_internal",
+      "detail": "ok",
+      "expected": "tefINTERNAL",
+      "pass": true
+    },
+    {
+      "actual": "tecFROZEN",
+      "case": "preclaim_asset_frozen_issue",
+      "detail": "ok",
+      "expected": "tecFROZEN",
+      "pass": true
+    },
+    {
+      "actual": "tecLOCKED",
+      "case": "preclaim_asset_frozen_mpt",
+      "detail": "ok",
+      "expected": "tecLOCKED",
+      "pass": true
+    },
+    {
+      "actual": "tecLOCKED",
+      "case": "preclaim_shares_frozen",
+      "detail": "ok",
+      "expected": "tecLOCKED",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preclaim_private_owner_ok",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_AUTH",
+      "case": "preclaim_private_no_domain_no_auth",
+      "detail": "ok",
+      "expected": "tecNO_AUTH",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preclaim_private_domain_valid",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preclaim_private_domain_expired_suppressed",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_AUTH",
+      "case": "preclaim_private_domain_invalid_passthrough",
+      "detail": "ok",
+      "expected": "tecNO_AUTH",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preclaim_public_no_domain_ok",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_AUTH",
+      "case": "preclaim_require_auth_passthrough",
+      "detail": "ok",
+      "expected": "tecNO_AUTH",
+      "pass": true
+    },
+    {
+      "actual": "tecINSUFFICIENT_FUNDS",
+      "case": "preclaim_insufficient_funds",
+      "detail": "ok",
+      "expected": "tecINSUFFICIENT_FUNDS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preclaim_exact_funds_ok",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecWRONG_ASSET",
+      "case": "preclaim_order_wrong_before_frozen",
+      "detail": "ok",
+      "expected": "tecWRONG_ASSET",
+      "pass": true
+    },
+    {
+      "actual": "tefINTERNAL",
+      "case": "apply_vault_missing_internal",
+      "detail": "ok",
+      "expected": "tefINTERNAL",
+      "pass": true
+    },
+    {
+      "actual": "tefINTERNAL",
+      "case": "apply_issuance_missing_internal",
+      "detail": "ok",
+      "expected": "tefINTERNAL",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_AUTH",
+      "case": "apply_private_nonowner_enforce_auth_fail",
+      "detail": "ok",
+      "expected": "tecNO_AUTH",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "apply_private_nonowner_enforce_ok",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "apply_public_creates_mptoken",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecINSUFFICIENT_RESERVE",
+      "case": "apply_public_authorize_fail",
+      "detail": "ok",
+      "expected": "tecINSUFFICIENT_RESERVE",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "apply_private_owner_authorized_flag",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecINTERNAL",
+      "case": "apply_shares_none_internal",
+      "detail": "ok",
+      "expected": "tecINTERNAL",
+      "pass": true
+    },
+    {
+      "actual": "tecPRECISION_LOSS",
+      "case": "apply_shares_zero_precision_loss",
+      "detail": "ok",
+      "expected": "tecPRECISION_LOSS",
+      "pass": true
+    },
+    {
+      "actual": "tecINTERNAL",
+      "case": "apply_assets_none_internal",
+      "detail": "ok",
+      "expected": "tecINTERNAL",
+      "pass": true
+    },
+    {
+      "actual": "tecINTERNAL",
+      "case": "apply_assets_back_exceeds_offered",
+      "detail": "ok",
+      "expected": "tecINTERNAL",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "apply_assets_back_less_ok",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecPATH_DRY",
+      "case": "apply_overflow_path_dry",
+      "detail": "ok",
+      "expected": "tecPATH_DRY",
+      "pass": true
+    },
+    {
+      "actual": "tecLIMIT_EXCEEDED",
+      "case": "apply_limit_exceeded",
+      "detail": "ok",
+      "expected": "tecLIMIT_EXCEEDED",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "apply_limit_zero_unlimited",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "apply_limit_exact_ok",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecINSUFFICIENT_FUNDS",
+      "case": "apply_asset_send_fail_passthrough",
+      "detail": "ok",
+      "expected": "tecINSUFFICIENT_FUNDS",
+      "pass": true
+    },
+    {
+      "actual": "tefINTERNAL",
+      "case": "apply_negative_balance_internal",
+      "detail": "ok",
+      "expected": "tefINTERNAL",
+      "pass": true
+    },
+    {
+      "actual": "tecLOCKED",
+      "case": "apply_share_send_fail_passthrough",
+      "detail": "ok",
+      "expected": "tecLOCKED",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "apply_success_totals",
+      "detail": "ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    }
+  ],
+  "digest": "b7745767cf46480c8adc6619177352bc3b2b6203525e8ff732203bd742845c4e",
+  "overall_pass": true,
+  "passed": 49,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 49
+}
